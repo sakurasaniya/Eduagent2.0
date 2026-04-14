@@ -1,0 +1,24 @@
+# Web framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# DeepSeek — use OpenAI SDK with DeepSeek base_url (official recommended approach)
+# See: https://api-docs.deepseek.com/
+openai>=1.30.0
+
+# Data / validation
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+tenacity>=8.2.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.20.0
+
+# Testing
+pytest>=8.1.0
+pytest-asyncio>=0.23.0
+pytest-mock>=3.14.0
+
+# Part 1 UI (optional)
+streamlit>=1.32.0
